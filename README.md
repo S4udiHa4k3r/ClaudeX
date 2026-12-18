@@ -62,6 +62,18 @@ for uploading one skill or copying folders.
 
 Full list in [catalog.md](catalog.md).
 
+## Who built it
+
+75 skills, built by two people:
+
+| Creator | Share | Skills |
+|---------|------:|-------:|
+| **RiyadhAlruqi** | 60% | 45 |
+| **SaudiRoot** | 40% | 30 |
+
+![RiyadhAlruqi](https://img.shields.io/badge/RiyadhAlruqi-60%25%20%C2%B7%2045%20skills-ff8a2a.svg?style=for-the-badge)
+![SaudiRoot](https://img.shields.io/badge/SaudiRoot-40%25%20%C2%B7%2030%20skills-ff5a7a.svg?style=for-the-badge)
+
 ## Repository layout
 
 ```
