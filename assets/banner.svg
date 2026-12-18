@@ -1,0 +1,42 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14100c"/>
+      <stop offset="1" stop-color="#0a0806"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="0.5" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#fb7185"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="26" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1196" height="316" rx="25" fill="none" stroke="#2a1f17" stroke-width="2"/>
+  <circle cx="1070" cy="60" r="150" fill="#f97316" opacity="0.08"/>
+
+  <!-- icon -->
+  <g transform="translate(160,160) scale(0.52)">
+    <g stroke="url(#acc)" stroke-width="42" stroke-linecap="round">
+      <line x1="-88" y1="-88" x2="88" y2="88"/>
+      <line x1="88" y1="-88" x2="-88" y2="88"/>
+    </g>
+    <g fill="#120d09" stroke="url(#acc)" stroke-width="10">
+      <rect x="-116" y="-116" width="56" height="56" rx="16"/>
+      <rect x="60" y="-116" width="56" height="56" rx="16"/>
+      <rect x="-116" y="60" width="56" height="56" rx="16"/>
+      <rect x="60" y="60" width="56" height="56" rx="16"/>
+    </g>
+    <circle cx="0" cy="0" r="30" fill="#120d09" stroke="url(#acc)" stroke-width="10"/>
+    <circle cx="0" cy="0" r="9" fill="#fed7aa"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="300" y="158" font-family="'Segoe UI',Arial,sans-serif" font-size="100"
+        font-weight="800" letter-spacing="2" fill="#f7efe8">Claude<tspan fill="#fb923c">X</tspan></text>
+  <rect x="304" y="182" width="150" height="6" rx="3" fill="url(#acc)"/>
+  <text x="306" y="226" font-family="'Courier New',monospace" font-size="26"
+        letter-spacing="2" fill="#fbbf24">75 skills for Claude, one easy install</text>
+  <text x="306" y="262" font-family="'Segoe UI',Arial,sans-serif" font-size="19"
+        fill="#9a8574">community project - not affiliated with Anthropic</text>
+</svg>

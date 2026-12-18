@@ -1,0 +1,9 @@
+{
+  "name": "claudex",
+  "version": "1.0.0",
+  "description": "70+ community skills for Claude across design, research, development, security, system maintenance, reports, and productivity.",
+  "author": { "name": "S4udiHa4k3r" },
+  "homepage": "https://github.com/S4udiHa4k3r/ClaudeX",
+  "license": "MIT",
+  "keywords": ["claude", "skills", "productivity", "security", "design", "development"]
+}

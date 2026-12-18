@@ -1,0 +1,15 @@
+{
+  "name": "claudex",
+  "owner": { "name": "S4udiHa4k3r" },
+  "metadata": {
+    "description": "ClaudeX - a community pack of 70+ skills for Claude.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "claudex",
+      "source": "./",
+      "description": "70+ skills: design, research, development, security, system, reports, productivity."
+    }
+  ]
+}
