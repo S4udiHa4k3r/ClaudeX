@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="ClaudeX" width="760"/>
+<img src="assets/ClaudeX-RiyadhAlruqi.png" alt="ClaudeX" width="760"/>
 
 ### 75 skills for Claude. One easy install.
 
