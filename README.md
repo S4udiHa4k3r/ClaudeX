@@ -9,6 +9,8 @@ good at recurring work - designing, researching, shipping code, defending
 systems, cleaning up a machine, writing reports, and more. Install the whole
 pack as a plugin, or grab a single skill.
 
+**Created by Riyadh-Alruqi & S4udiHa4k3r**
+
 [![Skills](https://img.shields.io/badge/skills-75-8b5cf6.svg)](catalog.md)
 [![Categories](https://img.shields.io/badge/categories-12-6366f1.svg)](catalog.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -90,15 +92,27 @@ Short, actionable guidance for the task.
 The `description` is what decides when the skill activates - make it specific.
 PRs that add or sharpen skills are welcome.
 
+## Credits
+
+ClaudeX is created and maintained by:
+
+- **Riyadh-Alruqi** - creator, design and branding
+- **S4udiHa4k3r** - creator and maintainer
+
+Banner, logo and all original content are (c) Riyadh-Alruqi & S4udiHa4k3r.
+
 ## License
 
-MIT (c) [S4udiHa4k3r](https://github.com/S4udiHa4k3r). Not affiliated with Anthropic.
+MIT (c) Riyadh-Alruqi & [S4udiHa4k3r](https://github.com/S4udiHa4k3r).
+Not affiliated with Anthropic.
 
 ---
 
 <div align="center">
 
 **Star the repo if ClaudeX saves you time.**
+
+Made with care by **Riyadh-Alruqi** & **S4udiHa4k3r**
 
 `claude` `claude-skills` `ai-skills` `productivity` `prompt-engineering`
 `developer-tools` `cybersecurity` `design` `automation`
